@@ -1,3 +1,5 @@
+# Basic Use Cases
+
 ## Database Initialization
 
 ## Table Definition and Configuration
