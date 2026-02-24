@@ -38,6 +38,9 @@ The main workspace provides a dedicated environment for drafting and managing SQ
 
 ### Script Execution
 
+### Importing Scripts
+
+### Exporting Scripts
 
 ### Results Set Extraction
 
