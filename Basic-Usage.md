@@ -28,7 +28,7 @@ The left-hand navigation panel provides a comprehensive overview of the database
 
 ### Object Retrieval and Exploration
 
-### Structural Modification and 
+### Structural Modification 
 
 ## SQL Execution and Script Management
 
